@@ -22,7 +22,7 @@ You should replicate the steps in your new system to find the new path.
 
 Then you can copy the file from old to new PC.
 
-The file looks like this:
+The file looks like this, where ### could be the PC user:
 
 ![image](https://github.com/user-attachments/assets/784a0391-9fdb-4b5e-b1db-7907549cb8d3)
 
